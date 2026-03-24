@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "tool": "python-password-auditor",
+    "timestamp": "2024-11-15T14:32:01Z"
+  },
+  "analysis": {
+    "password_length": 16,
+    "score": 85,
+    "label": "Very Strong",
+    "severity": "success",
+    "entropy_bits": 3.87,
+    "charset_size": 94,
+    "checks": {
+      "length_ok": true,
+      "has_lowercase": true,
+      "has_uppercase": true,
+      "has_digits": true,
+      "has_special": true,
+      "not_common": true
+    },
+    "patterns_detected": [],
+    "estimated_crack_time": "Centuries+",
+    "recommendations": [
+      "Password looks strong. Consider using a password manager."
+    ]
+  }
+}

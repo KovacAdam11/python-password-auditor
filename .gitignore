@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv
+venv/
+*.json
+!example_output.json
+.pytest_cache/
+.DS_Store
+wordlists/custom*.txt
